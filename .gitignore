@@ -1,0 +1,9 @@
+# 개인 출력물 (실제 명함 데이터)
+출력/
+samples/
+# 인쇄 업체가 제공한 템플릿 원본 (재배포하지 않음)
+assets/template.ai
+# 로컬 개발 설정
+.claude/
+.DS_Store
+*.log
